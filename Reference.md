@@ -1,0 +1,6 @@
+1. Jeannette M Wing. “Computational thinking”. Communications of the ACM, 49, 22-25, 2006. https://doi.org/10.1145/1118178.1118215
+2. Siu-Cheung Kong, Harold Abelson (Eds.). “Computational Thinking Education”. Springer. 2019. https://link.springer.com/book/10.1007/978-981-13-6528-7
+3. Valerie J. Shute, Chen Sun, Jodi Asbell-Clarke. “Demystifying computational thinking”. Educational Research Review 22, 142-158. 2017. https://doi.org/10.1016/j.edurev.2017.09.003
+4. Yetiştiren B, et al., 2023: “Evaluating the Code Quality of AI-Assisted Code Generation Tools: An Empirical Study on GitHub Copilot, Amazon CodeWhisperer, and ChatGPT”. arXiv:2304.10778v1, https://arxiv.org/pdf/2304.10778.pdf
+5. Christian T. Jacobs, Gerard J. Gorman, Huw E. Rees & Lorraine E. Craig (2016) “Experiences With Efficient Methodologies for Teaching Computer Programming to Geoscientists”, Journal of Geoscience Education, 64:3, 183-198. https://doi.org/10.5408/15-101.1
+6. Fagerlund, J, Häkkinen, P, Vesisenaho, M, Viiri, J. “Computational thinking in programming with Scratch in primary schools: A systematic review”. Computer Applications in Engineering Education 29, 12–28. 2021. https://doi.org/10.1002/cae.22255
