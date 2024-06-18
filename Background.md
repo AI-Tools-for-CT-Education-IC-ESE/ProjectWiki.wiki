@@ -4,3 +4,4 @@
 ### Khanmigo.ai
 ### Code signal
 ### Chatgpt Edu
+https://openai.com/index/introducing-chatgpt-edu/
