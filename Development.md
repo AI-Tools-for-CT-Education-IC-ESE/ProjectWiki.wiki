@@ -2,7 +2,7 @@
 ## version 0.1
 Models: gpt 4 and text-embedding-ada-002
 * Chatbot Agent
-* load documents 
+* Load documents 
 * Q&A
 * Summerization
 * Dashboard to monitor system performance: i.e. Low latency
