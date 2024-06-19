@@ -1,3 +1,13 @@
+# Features
+## version 0.1
+Models: gpt 4 and text-embedding-ada-002
+* Chatbot Agent
+* load documents 
+* Q&A
+* Summerization
+* Dashboard to monitor system performance: i.e. Low latency
+* Collecting Data and log for evaluation
+
 # System Architecture
 
 FileLoaderFactory
@@ -12,9 +22,4 @@ FileLoaderFactory
 gpt 4 and text-embedding-3-large
 
 _(Q: can we use gpt 4 and text-embedding-3-large in the same project?)_
-
-### Functions:
-* Q&A
-* Import/Load documents
-* Summarisation
-* Chatbot Agent   
+  
