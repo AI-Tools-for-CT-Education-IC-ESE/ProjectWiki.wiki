@@ -1,6 +1,8 @@
 # Features
 ## version 0.1
 Models: gpt 4 and text-embedding-ada-002
+* FrontEnd
+* BackEnd
 * Chatbot Agent
 * Load documents 
 * Q&A
