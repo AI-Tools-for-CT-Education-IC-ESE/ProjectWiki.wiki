@@ -15,5 +15,6 @@ _(Q: can we use gpt 4 and text-embedding-3-large in the same project?)_
 
 ### Functions:
 * Q&A
+* Import/Load documents
 * Summarisation
 * Chatbot Agent   
