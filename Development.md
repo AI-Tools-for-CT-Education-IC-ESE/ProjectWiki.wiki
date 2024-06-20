@@ -1,8 +1,9 @@
 # Features
 ## version 0.1
 Models: gpt 4 and text-embedding-ada-002
-* FrontEnd
-* BackEnd
+* FrontEnd: accessing chat history, edit prompt, load resources, log,....
+* BackEnd: process user input, user management, generate response;
+* Connection between FrontEnd and BackEnd
 * Chatbot Agent
 * Load documents 
 * Q&A
@@ -24,4 +25,6 @@ FileLoaderFactory
 gpt 4 and text-embedding-3-large
 
 _(Q: can we use gpt 4 and text-embedding-3-large in the same project?)_
+
+https://medium.com/@woyera/9-components-you-need-to-build-a-custom-ai-chat-bot-on-your-own-data-7a3e212ca2d3
   
