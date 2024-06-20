@@ -4,6 +4,7 @@ Models: gpt 4 and text-embedding-ada-002
 * FrontEnd: accessing chat history, edit prompt, load resources, log,....
 * BackEnd: process user input, user management, generate response;
 * Connection between FrontEnd and BackEnd
+* DB: user metadata and vector store, etc
 * Chatbot Agent
 * Load documents 
 * Q&A
