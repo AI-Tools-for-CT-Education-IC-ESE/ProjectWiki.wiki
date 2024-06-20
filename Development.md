@@ -27,5 +27,7 @@ gpt 4 and text-embedding-3-large
 
 _(Q: can we use gpt 4 and text-embedding-3-large in the same project?)_
 
-https://medium.com/@woyera/9-components-you-need-to-build-a-custom-ai-chat-bot-on-your-own-data-7a3e212ca2d3
+References:
+1. https://medium.com/@woyera/9-components-you-need-to-build-a-custom-ai-chat-bot-on-your-own-data-7a3e212ca2d3
+2. A good tutorial to create a chatbot (frontend and backend) https://realpython.com/build-llm-rag-chatbot-with-langchain/#demo-an-llm-rag-chatbot-with-langchain-and-neo4j
   
