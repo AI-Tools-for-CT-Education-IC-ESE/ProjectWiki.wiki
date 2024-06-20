@@ -1,7 +1,7 @@
 # Features
 ## version 0.1
 Models: gpt 4 and text-embedding-ada-002
-* FrontEnd: accessing chat history, edit prompt, load resources, log,....
+* _FrontEnd: accessing chat history, edit prompt, load resources, log,...._
 * BackEnd: process user input, user management, generate response;
 * Connection between FrontEnd and BackEnd
 * DB: user metadata and vector store, etc
@@ -14,6 +14,8 @@ Models: gpt 4 and text-embedding-ada-002
 
 # System Architecture
 
+Flexible and extensible architecture 
+1. Support different user interfaces 
 FileLoaderFactory
 
 ## Context Management
