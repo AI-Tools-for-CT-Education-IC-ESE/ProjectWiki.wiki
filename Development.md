@@ -1,7 +1,7 @@
 # Features
 ## version 0.1
 Models: gpt 4 and text-embedding-ada-002
-* _FrontEnd: accessing chat history, edit prompt, load resources, log,...._
+* _FrontEnd: accessing chat history, edit prompt, load resources, log,...._ (We will not focus on FrontEnd at the moment)
 * BackEnd: process user input, user management, generate response;
 * Connection between FrontEnd and BackEnd
 * DB: user metadata and vector store, etc
@@ -28,6 +28,8 @@ Questions to be answered:
 _1. Can we use Gpt 4 and text-embedding-3-large in the same project?_
 
 _2. There are some Chat bot platforms (https://medium.com/@Logelite_Pvt_Ltd/exploring-the-top-13-open-source-chatbot-platforms-for-2024-empowering-conversational-ai-057d6e702854), should we use one of them?_
+
+_No, we will not use them at the time being for better flexibility_
 
 _3. which user interface do we want?_
 
