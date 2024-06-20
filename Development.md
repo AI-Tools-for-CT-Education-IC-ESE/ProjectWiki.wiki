@@ -23,9 +23,11 @@ FileLoaderFactory
 
 Questions to be answered:
 
-_(1. Can we use Gpt 4 and text-embedding-3-large in the same project?)_
-_(2. There are some Chat bot platforms (https://medium.com/@Logelite_Pvt_Ltd/exploring-the-top-13-open-source-chatbot-platforms-for-2024-empowering-conversational-ai-057d6e702854), should we use one of them?)_
-_(3. which user interface do we want? )_
+_1. Can we use Gpt 4 and text-embedding-3-large in the same project?_
+
+_2. There are some Chat bot platforms (https://medium.com/@Logelite_Pvt_Ltd/exploring-the-top-13-open-source-chatbot-platforms-for-2024-empowering-conversational-ai-057d6e702854), should we use one of them?_
+
+_3. which user interface do we want? _
 
 References:
 1. https://medium.com/@woyera/9-components-you-need-to-build-a-custom-ai-chat-bot-on-your-own-data-7a3e212ca2d3
