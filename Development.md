@@ -32,6 +32,7 @@ _2. There are some Chat bot platforms (https://medium.com/@Logelite_Pvt_Ltd/expl
 _No, we will not use them at the time being for better flexibility_
 
 _3. which user interface do we want?_
+Flexible UI interface/connection between UI and backend service; 
 
 References:
 1. https://medium.com/@woyera/9-components-you-need-to-build-a-custom-ai-chat-bot-on-your-own-data-7a3e212ca2d3
