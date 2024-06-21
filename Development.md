@@ -34,6 +34,10 @@ _No, we will not use them at the time being for better flexibility_
 _3. which user interface do we want?_
 Flexible UI interface/connection between UI and backend service; 
 
+_4. What is the embedding model? and How to use the embedding model to generate the embedding of imported document?_
+
+_5. 
+
 References:
 1. https://medium.com/@woyera/9-components-you-need-to-build-a-custom-ai-chat-bot-on-your-own-data-7a3e212ca2d3
 2. A good tutorial to create a chatbot (frontend and backend) https://realpython.com/build-llm-rag-chatbot-with-langchain/#demo-an-llm-rag-chatbot-with-langchain-and-neo4j
