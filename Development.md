@@ -15,8 +15,9 @@ Models: gpt 4 and text-embedding-ada-002
 # System Architecture
 
 Flexible and extensible architecture 
-1. Support different user interfaces 
-FileLoaderFactory
+1. Support different user interfaces
+2. Easy to integrate different tools 
+
 
 ## Context Management
 
