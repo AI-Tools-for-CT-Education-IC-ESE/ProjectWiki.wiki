@@ -1,6 +1,7 @@
 # Features
 ## version 0.1
 Models: gpt 4 and text-embedding-ada-002
+        llama in local service
 * Switch between models
 * Select course/topics
 * User login / Guests
