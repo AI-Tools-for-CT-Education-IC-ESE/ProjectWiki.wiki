@@ -2,7 +2,7 @@
 ## version 0.1
 Models: gpt 4 and text-embedding-ada-002
         llama in local service
-* Switch between models
+* Switch between llm models
 * Select course/topics
 * User login / Guests
 * Stress test
