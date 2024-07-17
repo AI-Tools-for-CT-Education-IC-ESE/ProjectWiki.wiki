@@ -1,6 +1,10 @@
 # Features
 ## version 0.1
 Models: gpt 4 and text-embedding-ada-002
+* Switch between models
+* Select course/topics
+* User login / Guests
+* Stress test
 * _FrontEnd: accessing chat history, edit prompt, load resources, log,...._ (We will not focus on FrontEnd at the moment)
 * BackEnd: process user input, user management, generate response;
 * Connection between FrontEnd and BackEnd
@@ -11,6 +15,8 @@ Models: gpt 4 and text-embedding-ada-002
 * Summerization
 * Dashboard to monitor system performance: i.e. Low latency
 * Collecting Data and log for evaluation
+* Unit test Framework 
+* Stress test
 
 # System Architecture
 
